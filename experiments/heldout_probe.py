@@ -14,6 +14,8 @@ import numpy as np
 import lgcm
 
 
+import utils.transport
+import utils.session
 SEEDS = (11, 23, 41, 59)
 LENGTHS = {"A": 100, "B": 100, "A_RETURN": 100, "C": 100}
 PHASE_LABELS = {
